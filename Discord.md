@@ -209,7 +209,7 @@
     });
 ```
 
-## run()
+### run()
 
 > You MUST execute this function at the very last of your php script.
 > Every code after this function may get ignored or cause errors.
