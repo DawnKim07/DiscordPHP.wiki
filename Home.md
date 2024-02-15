@@ -1,4 +1,4 @@
-# Discord
+# DiscordPHP
 
  - Class 'Discord' is consisted of class itself and every subclasses needed for this library.
  - The title class(\Discord) builds The Gateway API(https://discord.com/developers/docs/topics/gateway)
