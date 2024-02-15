@@ -1,5 +1,5 @@
 # Introduction
-#### Wiki Home
+### Wiki Home
   * [Home](https://github.com/DawnKim07/DiscordPHP/wiki/Home)
 ## API Reference
   * [Discord](https://github.com/DawnKim07/DiscordPHP/wiki/Discord)
