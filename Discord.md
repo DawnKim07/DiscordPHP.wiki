@@ -1,6 +1,4 @@
-# Discord
-
-## Help
+# Help
 
 > The statements below are for PHP or programming beginners.
 > Advanced users are good to pass it.
@@ -27,9 +25,9 @@
         // since the function's parameter 'with_localizations' is Nullable, both are valid to use.
 ```
 
-## Setting Up
+# Setting Up
 
-### Config File
+## Config File
 
  - This library needs a JSON config file which contains information about your discord bot.
  - The file name must be 'config.json'.
@@ -37,12 +35,12 @@
  - The file must contain these keys and according values: "token", "app_id", and "guild_id".
  - "token" means your Bot Token and "app_id" means your Bot Application ID. Both can be viewd at your Discord Developer Portal.
 
-### Library Contained
+## Library Contained
 
  - This library contains the library 'ReactPHP'.
  - You can see more infos here: https://github.com/reactphp
 
-## SubClasses
+# SubClasses
 
  - Reference
    - API Reference
@@ -159,9 +157,9 @@
    - Voice
      - [Discord\Voice\Region]
        
-## Special Values
+# Special Values
 
-### <a id="locales">Locales [string]</a>
+## <a id="locales">Locales [string]</a>
 
  - **"id"**	: Indonesian	(Bahasa Indonesia)
  - **"da"** : Danish (Dansk)
@@ -211,7 +209,7 @@
     });
 ```
 
-### run()
+## run()
 
 > You MUST execute this function at the very last of your php script.
 > Every code after this function may get ignored or cause errors.
