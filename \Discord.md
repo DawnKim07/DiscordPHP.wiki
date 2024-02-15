@@ -1,4 +1,4 @@
-# Discord
+# 1. Discord
 
  - Class 'Discord' is consisted of class itself and every subclasses needed for this library.
  - The title class(\Discord) builds The Gateway API(https://discord.com/developers/docs/topics/gateway)
@@ -9,7 +9,7 @@
  - Since this class functions include some 'echo' functions, your PHP console can show some messages.
    If you want to get rid of them, you can delete their original 'echo' functions.
 
-# Help
+# 2. Help
 
 > The statements below are for PHP or programming beginners.
 > Advanced users are good to pass it.
@@ -36,7 +36,7 @@
         // since the function's parameter 'with_localizations' is Nullable, both are valid to use.
 ```
 
-# Setting Up
+# 3. Setting Up
 
 ## Config File
 
@@ -51,7 +51,7 @@
  - This library contains the library 'ReactPHP'.
  - You can see more infos here: https://github.com/reactphp
 
-# SubClasses
+# 4. SubClasses
 
  - Reference
    - API Reference
@@ -168,7 +168,7 @@
    - Voice
      - [Discord\Voice\Region]
        
-# Special Values
+# 5. Special Values
 
 ## <a id="locales">Locales [string]</a>
 
@@ -204,7 +204,7 @@
  - **"zh-TW"** : Chinese, Taiwan (繁體中文)
  - **"ko"** : Korean (한국어)
 
-# Functions
+# 6. Functions
 
 ## OnEvent()
 
