@@ -1,8 +1,6 @@
-# <a id="discord-dataformat-image">Discord\DataFormat\Image</a>
+# Function
 
-## Function
-
-### set()
+## set()
 
 > Whenever you use this function again and again, the file gets overwritten.
 
