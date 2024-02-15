@@ -193,9 +193,9 @@
  - **"zh-TW"** : Chinese, Taiwan (繁體中文)
  - **"ko"** : Korean (한국어)
 
-## Functions
+# Functions
 
-### OnEvent()
+## OnEvent()
 
  - Syntax: **OnEvent(string $event, callback $callback)**
  - Usage: Runs the callback function when the specified event happens. <br/>
@@ -209,7 +209,7 @@
     });
 ```
 
-### run()
+## run()
 
 > You MUST execute this function at the very last of your php script.
 > Every code after this function may get ignored or cause errors.
